@@ -1,0 +1,17 @@
+{
+    "bitcoin": {
+        "usd": 62284,
+        "usd_market_cap": 1248758453501.822,
+        "usd_24h_change": -5.504791401576814
+    },
+    "ethereum": {
+        "usd": 1673.94,
+        "usd_market_cap": 201805165837.55518,
+        "usd_24h_change": -5.753138616618106
+    },
+    "solana": {
+        "usd": 68.66,
+        "usd_market_cap": 39834158832.6581,
+        "usd_24h_change": -6.856618402397857
+    }
+}
