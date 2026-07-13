@@ -1,5 +1,6 @@
 from airflow import DAG
-from airflow.operators.bash import BashOperator
+from airflow.operators.bash import BashOperator  # type: ignore[import]
+# ...existing code...rs.bash import BashOperator
 from datetime import datetime, timedelta
 
 default_args = {

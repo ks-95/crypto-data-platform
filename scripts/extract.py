@@ -1,21 +1,29 @@
 import requests
+from pathlib import Path
 import json
 from datetime import datetime
-from pathlib import Path
 
-# API URL
-url = "https://api.coingecko.com/api/v3/simple/price"
+url = "https://api.coingecko.com/api/v3/coins/markets"
+
+# Note: If you are using a Free Demo API key, your URL should look like:
+# url = "https://demo.coingecko.com/api/v3/coins/markets"
 
 params = {
+    "vs_currency": "usd",
     "ids": "bitcoin,ethereum,solana",
-    "vs_currencies": "usd",
-    "include_market_cap": "true",
-    "include_24hr_change": "true"
+    "order": "market_cap_desc",
+    "per_page": 100,
+    "page": 1,
+    "sparkline": "false",
+    "price_change_percentage": "24h"
 }
 
-response = requests.get(url, params=params)
-
+response = requests.get(url, params = params
+                       )
 data = response.json()
+
+##print(json.dumps(data, indent=4))
+
 
 # Timestamp
 timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")

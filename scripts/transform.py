@@ -40,13 +40,13 @@ with open(latest_file, "r") as f:
 # Transform data
 records = []
 
-for coin, values in raw_data.items():
+for values in raw_data:
     records.append({
         "timestamp": datetime.now(),
-        "coin": coin,
-        "price_usd": values.get("usd"),
-        "market_cap_usd": values.get("usd_market_cap"),
-        "change_24h_pct": values.get("usd_24h_change")
+        "coin": values.get("id"),
+        "price_usd": values.get("current_price"),
+        "market_cap_usd": values.get("market_cap"),
+        "change_24h_pct": values.get("price_change_percentage_24h")
     })
 
 # Create DataFrame
