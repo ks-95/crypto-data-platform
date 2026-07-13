@@ -85,7 +85,7 @@ http://localhost:8080
 
 ## Power BI Dashboard
 
-![Dashboard](docs/dashboard.png)
+![Dashboard](docs/crypto_pipeline-1.png)
 
 
 ## Airflow DAG
